@@ -21,6 +21,22 @@ the real target and result capture. Keep downloaded, adopted and applied facts
 distinct; none marks a reference as owner-approved. Keep the catalog/gallery
 pointer in the existing design entrypoint, respecting its privacy boundary.
 
+### Inherit a Reference Loom kit
+
+When a `$reference-loom` kit (`manifest.json`, optional `HANDOFF.md`) supplies the
+direction:
+
+1. **Reopen every `keep` anchor image/clip visually** before writing code; never
+   treat `manifest.json` prose as a substitute for inspecting pixels.
+2. **Open and run every kept `spike`** in a real browser, and read `HANDOFF.md`
+   / `visual_contract` plus any owner `decision_note`s.
+3. **Build CSS and layout directly on top of the kept spike's tokens**,
+   proportions, typography scale, and optical layers—never reset to a blank
+   generic card grid.
+4. **Enforce `exclude` and `do_not_regress_to`** across secondary routes, forms,
+   modals, and mobile layouts so integration does not wash out the spike's
+   character.
+
 | Input | Carry into implementation | Do not infer |
 | --- | --- | --- |
 | Keywords or short descriptions | Product-specific attention, density, reading, material, and interaction choices | A universal palette or template; that missing taste history means missing task context |
@@ -79,7 +95,10 @@ Implement structure and behavior together:
 Keep engineering and method explanations in the usage note or handoff unless
 they help a person make a real product decision. The screen needs useful units,
 scope, and honest feedback; it does not need to announce the fixture, absence
-of a CDN, or every design prohibition the implementer followed.
+of a CDN, or every design prohibition the implementer followed. Keep data,
+provenance, and attribution truthful, and place methodology notes or
+disclaimers in quiet subordinate coordinates so the experiential subject leads
+the screen rather than turning the opening into an explanatory museum placard.
 
 For example, preserving an airy record overview does not mean truncating real
 notes or shrinking type to preserve its empty area. Regroup metadata, constrain

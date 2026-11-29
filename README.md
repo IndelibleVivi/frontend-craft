@@ -226,16 +226,24 @@ benchmark. See the [walkthrough and storage details](examples/workflow/README.md
 
 ## Method navigation
 
-![Architecture: current evidence guides the skill router and host execution; local records and an authorized derived cloud index are optional](docs/visuals/architecture.en.svg)
+![Architecture: current evidence guides the skill router across Explore (plate spike / optional Reference Loom), Converge, and Verify; local records and optional cold-path helpers stay separate](docs/visuals/architecture.en.svg)
 
 The arrows describe guidance and feedback, not a mandatory execution pipeline.
 The [visual language and architecture source map](docs/visuals/README.md)
 explain the relationships and the editable artwork.
 
 [SKILL.md](SKILL.md) is the daily entrypoint and owns routing and the shared
-contract. The references own focused methods; each has its own trigger, and
-they are not a mandatory pipeline or separately installed skills. Grouped by
-intent:
+contract. Open visual directions and whole-result visual rescues follow a
+two-phase path: **Explore** first (via `$reference-loom` when installed, or
+[design direction](references/design-direction.md), delivering a standalone
+1-screen real-content browser plate spike before building a full routed site),
+then **Converge** (inheriting that spike's visual contract into [Build](references/build.md)
+and [QA](references/qa-contract.md) while cleaning up collisions and wiring real
+state). Cold archival/governance references (`catalog-operations`, `memory-operations`,
+`cloudflare-memory`, `lineage`, `behavior-cases`) load only on demand, never as
+routine overhead during UI construction. The references own focused methods;
+each has its own trigger, and they are not a mandatory pipeline or separately
+installed skills. Grouped by intent:
 
 - **Understand the request:** [decipher intent](references/intent-decipher.md),
   [design direction](references/design-direction.md).

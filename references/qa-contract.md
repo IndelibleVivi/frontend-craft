@@ -156,6 +156,27 @@ For an explicit reference or aesthetic goal, use the goal loop in
 not only the presence of recognizable colors or motifs. Keep the original
 target visible when choosing the next implementation change.
 
+### Anchor survival and craft-collision check
+
+When integrating a `$reference-loom` kit or an approved plate spike, compare the
+built primary view plus one secondary/mobile state **side-by-side** against
+every `keep` anchor and the original spike:
+
+1. Spatial proportion, focal gravity, and edge/bleed relationships survived
+   integration;
+2. Surface and optical qualities survived without collapsing into uniform
+   bordered boxes or unintegrated clipart stickers;
+3. Every anchor `exclude` and `visual_contract.do_not_regress_to` boundary still
+   holds;
+4. Convergence repaired expressive-draft craft regressions: text-on-text
+   collisions, clipped cards or headings at section edges, duplicated
+   section/column copy, status toasts covering readable prose, and unbalanced
+   empty voids in comparison views.
+
+If visual life collapsed during integration, route back to `$reference-loom`
+`rescue` (or reopen the composing premise) instead of apologetically muting
+contrast and thinning typography.
+
 Keep functional correctness, task usability, and visual quality as separate
 results. Passing many interaction/layout checks does not increase the evidence
 for taste. An agent-authored brief, simulated praise, or preservation of a

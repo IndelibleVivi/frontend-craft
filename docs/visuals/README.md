@@ -80,11 +80,11 @@ instructions and performs authorized actions with its available tools.
 
 | Visual relationship | Current source |
 | --- | --- |
-| Current request, accepted design, and repository/runtime evidence guide the work | [SKILL.md: core contract and working method](../../SKILL.md) |
-| One router loads focused methods only when needed | [SKILL.md: routing](../../SKILL.md), [method navigation](../../README.md#method-navigation) |
-| The host changes the real product and checks rendered behavior; revisions return to the applicable method | [Build](../../references/build.md), [critique and revision](../../references/critique-revision.md), [QA contract](../../references/qa-contract.md) |
-| Optional local context and bounded case retrieval support the host | [Local helper](../../scripts/fc_memory.py), [memory operations](../../references/memory-operations.md) |
-| Optional authorized Cloudflare use sends allowlisted case text and natural-language queries; its index is derived | [Cloudflare helper](../../scripts/fc_cloudflare.py), [Cloudflare memory](../../references/cloudflare-memory.md) |
+| Current request, accepted design, and repository/runtime evidence guide the work | [SKILL.md: core contract and two-phase routing](../../SKILL.md) |
+| Explore opens unresolved directions via a 1-screen real-content plate spike (or optional `$reference-loom`) | [SKILL.md: separate exploration from convergence](../../SKILL.md), [design direction](../../references/design-direction.md) |
+| Converge inherits the spike's visual contract into real code and behavior | [Build](../../references/build.md), [evolve](../../references/evolve.md), [method navigation](../../README.md#method-navigation) |
+| Verify checks rendered behavior, anchor survival, and craft collisions; revisions return to the applicable method | [QA contract](../../references/qa-contract.md), [critique and revision](../../references/critique-revision.md) |
+| Optional cold-path local records, catalogs, and authorized Cloudflare retrieval load only on demand | [Local helper](../../scripts/fc_memory.py), [memory operations](../../references/memory-operations.md), [Cloudflare helper](../../scripts/fc_cloudflare.py), [Cloudflare memory](../../references/cloudflare-memory.md) |
 
 The case embedding allowlist is `title`, `statement`, `next_action`, `keywords`,
 and `limits`. Current context and evidence pointers stay local. The dashed
@@ -98,7 +98,7 @@ Canon 是冰淇淋色系的像素小世界：奶油天空、薄荷和香芋色�
 
 三张 banner 都由仓库中的 Python 标准库脚本绘制，字形、sprite、坐标与配色可以直接修改。不使用 ImageGen、外部图片或字体。修改源脚本后重新生成 SVG，不把导出图当另一套源。架构图则保持原生 SVG 文字与明确的关系线，源文件可直接编辑。
 
-架构图表示方法引导与反馈关系，不是强制流水线。下方本地记录与 Cloudflare 均为可选路径；只有经授权的白名单案例文本与查询可以传出，当前上下文与证据指针留在本地。实际 demo 和风格展示的截图须从真实页面重新捕获。
+架构图表示探索（单屏真文案试片／可选 `$reference-loom`）→ 收口（`build` + `evolve`）→ 验证（`QA` + 锚点核对）的引导与反馈关系，不是强制流水线。下方本地记录、catalog 与 Cloudflare 均为按需冷路径；只有经授权的白名单案例文本与查询可以传出，当前上下文与证据指针留在本地。实际 demo 和风格展示的截图须从真实页面重新捕获。
 
 Original artwork and explanatory assets: **Frontend Craft — Faye & Cove**,
 under [CC BY-NC-SA 4.0](../../LICENSE-DOCUMENTATION.md). Functional rendering

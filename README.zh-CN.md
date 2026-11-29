@@ -115,11 +115,11 @@ python3 -m http.server 4182 --bind 127.0.0.1
 
 ## 方法导航
 
-![架构：当前依据引导 skill 路由与宿主执行；本地记录和经授权的派生云索引均为可选](docs/visuals/architecture.zh-CN.svg)
+![架构：当前依据引导 skill 入口完成探索（单屏试片／可选 Reference Loom）、收口与验证；本地记录与可选冷路径助手按需加载](docs/visuals/architecture.zh-CN.svg)
 
-箭头表示方法引导与反馈关系，不是强制执行流水线。[视觉语言与架构来源映射](docs/visuals/README.md)说明了这些关系，以及可编辑的图稿。
+箭头表示方法引导与反馈关系，不是强制流水线。[视觉语言与架构来源映射](docs/visuals/README.md)说明了这些关系，以及可编辑的图稿。
 
-[SKILL.md](SKILL.md) 是日常入口，负责路由与共享契约。各参考文件负责聚焦方法；每个都有自己的触发条件，它们不是必需的流水线，也不是单独安装的技能。按意图分组：
+[SKILL.md](SKILL.md) 是日常入口，负责路由与共享契约。开放视觉方向与整体视觉救稿采用两阶段路径：先进入**探索态**（已安装时路由至 `$reference-loom`，否则用[设计方向](references/design-direction.md)，在铺开整站路由前先交一屏真实文案的浏览器 plate spike），方向成立后再进入**收口态**（在[构建](references/build.md)与 [QA 契约](references/qa-contract.md) 中完整继承 spike 的视觉契约、接入真实状态并清理局部碰撞与截断）。冷路径归档与治理文档（`catalog-operations`、`memory-operations`、`cloudflare-memory`、`lineage`、`behavior-cases`）仅按需触发加载，不作为日常界面开发的常驻负担。各参考文件负责聚焦方法；每个都有自己的触发条件，它们不是必需的流水线，也不是单独安装的技能。按意图分组：
 
 - **理解请求：**[解读意图](references/intent-decipher.md)、[设计方向](references/design-direction.md)。
 - **找到制作解法：**[参考来源与制作方法](references/reference-sources.md)、[style slots](references/style-slots.md)。

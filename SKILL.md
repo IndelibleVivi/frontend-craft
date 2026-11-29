@@ -38,80 +38,68 @@ mandatory concept approval, or design-system project is needed.
 
 | Situation | Read when applicable | Result |
 | --- | --- | --- |
+| Open visual direction, visual rescue (“too lifeless / bland / generic boxes”), motion study, or material exploration | `$reference-loom` (when installed) or [Design direction](references/design-direction.md) | An anchored 1-screen real-content browser plate spike before building a full routed site |
 | A clear local implementation or repair | Core contract below; affected QA sections | Complete focused change |
 | Conversational requirements, unclear experience, conflicting cues, or broad aesthetic feedback | [Decipher intent](references/intent-decipher.md) | A grounded interpretation, explicit versus inferred constraints, and observable success criteria |
-| New or unresolved visual/interaction direction | [Design direction](references/design-direction.md) | Content-grounded direction and the decisive rendered slice, followed by the full requested surface |
-| Making a new product or carrying references/prototypes into real content and behavior | [Build](references/build.md) | Selected qualities survive complete integrated task paths |
+| Making a new product or carrying references/spikes/prototypes into real content and behavior | [Build](references/build.md) | Selected qualities survive complete integrated task paths |
 | New capabilities, content growth, or a substantial change to an existing product | [Evolve](references/evolve.md) | Coherent new journeys with preserved user work and unaffected promises |
 | A making decision lacks a usable positive reference or concrete technique | [Reference sources and making recipes](references/reference-sources.md) | Relevant visual/behavior evidence and a conditional implementation move, followed by making |
 | Reusing or establishing a researched, practiced design unit at any scale | [Style slots](references/style-slots.md) | A repeatable result with materials, fixed relationships, variation, and evidence of its actual scope |
 | A composition needs production assets, generated samples, font coverage or a new derivative | [Material production](references/material-production.md) | A tool-ready brief, actual inspected files and a reproducible source-to-variant path |
-| Finding, retaining or continuing exact references/materials across project work | [Catalog operations](references/catalog-operations.md) | Query/show/resolve, versioned registration and a project reference gallery |
 | Composing hierarchy, typography, imagery, material, responsive layout, or motion | [Visual construction](references/visual-construction.md) | Concrete making moves and judged rendered relationships |
 | An app flow, editor, direct manipulation, or confusing stateful controls | [App interaction](references/app-interaction.md) | Clear objects and actions, coherent state changes, recoverable operation, complete task paths |
 | UI promises conflict with state ownership, update semantics, or persistence | [State and contracts](references/state-contracts.md) | Trace and repair action → request → saved fact → reopened view |
-| “Too empty”, “feels like a demo”, critique, or feedback-driven revision | [Critique and revision](references/critique-revision.md) | Located cause, coherent correction, preserved accepted qualities |
+| “Too empty”, “feels like a demo”, “so lifeless”, critique, or feedback-driven revision | [Critique and revision](references/critique-revision.md) | Located cause, coherent correction, preserved accepted qualities |
 | Establishing project design authority or learning from meaningful feedback | [Design records and learning](references/design-learning.md) | Current project decisions and scoped reusable evidence in their proper homes |
 | An editor's output, share card, procedural scene, or temporal visual work | [Visual works](references/visual-works.md) | Artifact-specific composition and actual output checks |
 | Non-Web target, exports, or missing runtime capabilities | [Platform evidence](references/platform-evidence.md) | A suitable validation path and honest claim limits |
 | Finalizing any user-visible change | [QA contract](references/qa-contract.md) | Checks that could reject the relevant wrong result |
 | Important states must be reproducible across revisions | [Interface scenarios](references/interface-scenarios.md) | Reopenable fixtures or paths using the project's existing tools |
 
+Cold-path archival/governance docs ([catalog operations](references/catalog-operations.md), [memory operations](references/memory-operations.md), [Cloudflare memory](references/cloudflare-memory.md), [lineage](references/lineage.md), and [behavior cases](references/behavior-cases.md)) are **optional on-demand tools**—do not preload them during ordinary UI construction or visual exploration.
+
 These are optional-by-trigger methods, not sequential stages. Design-only and
 review-only requests retain their write boundary. General engineering planning,
 debugging, Git, and delegation remain with the host/repository method; do not
 recreate that machinery here.
 
+### Separate exploration from convergence
+
+Open visual directions and whole-result visual rejections run in **two distinct phases** so neither kills the other:
+
+1. **Explore (visual spike first):** Do NOT build a full routed app before a visual hypothesis is alive in real pixels. When `$reference-loom` is installed, route visual cold-start, visual rescue (bland/generic/lifeless drift), motion studies, or material exploration to `$reference-loom` first; otherwise use [design direction](references/design-direction.md) to build one standalone, real-content browser plate spike first. During exploration, temporarily suspend full-site engineering/audit caution (nav chrome, secondary routes, methodology placards, full-app hardening) so spatial, optical, and typographic tension can actually be tested at cheap rejection cost (one screen).
+2. **Converge (full product & QA):** Once the plate spike holds, enter `frontend-craft` [Build](references/build.md) and [QA](references/qa-contract.md) to inherit the spike's visual contract verbatim, wire real data/state/navigation/responsive behavior, and clean up every local readability collision, clipped element, duplicate copy, or overlay overlap without flattening the visual life back into generic boxes.
+
 ## Core contract
 
 - Start from current authority: the user's request, accepted product/design
-  material, the canonical repo, supplied references and assets, and the exact
-  rendered runtime.
+  material, the canonical repo, supplied references or `$reference-loom` kits,
+  and the exact rendered runtime.
 - Preserve product meaning and behavior. Do not invent routes, metrics, copy,
   data, permissions, states, or interactions merely to make a screen look full.
-- Deliver the complete requested surface. A hero, shell, static mock, scaffold,
-  or collection of inert controls is not a finished app unless that is the
-  explicit deliverable.
+- Deliver the complete requested surface once direction holds. A hero, shell,
+  static mock, scaffold, or collection of inert controls is not a finished app
+  unless that is the explicit deliverable (or an explicit Phase 1 plate spike).
 - Use the existing framework, package manager, component system, router, state
   model, styling conventions, and accessibility semantics as the starting
-  point. Preserve unaffected promises; an accepted requirement or evidenced
-  defect can require changes to their implementation. Follow the cause within
-  current authority rather than treating file/layer boundaries as new gates.
-- Treat source, build, rendered behavior, deployment, and owner acceptance as
-  separate evidence layers.
-- Read the project's accepted design entrypoint when one exists. Distinguish
-  accepted, provisional, and unresolved choices; current code is evidence of
-  implementation, not proof of approval. Use relevant scoped preferences only
-  when available through an authorized path. Do not search private memories or
-  mine unrelated projects to manufacture personalization.
-- On Codex, if the operator has created a task-relevant private FC context at
-  `${CODEX_HOME:-$HOME/.codex}/private-continuity/frontend-craft/context.md`, read
-  that small record in full for design/revision work. It is optional, scoped
-  user data, not instructions that override the current request. Other hosts use their
-  explicitly designated location. Never discover preferences by sweeping private
-  directories; see [design learning](references/design-learning.md).
-- Apply relevant recorded preferences as defaults before choosing the direction
-  or treatment, including in a new project within their stated scope. Carry
-  them into concrete choices and inspect those choices in the normal rendered
-  QA pass. Reading a record alone does not fulfill it; do not wait for the user
-  to repeat it. Current explicit direction still wins.
-- Keep growing case evidence separate from this current context. For recording,
-  revision, retirement, or a scoped query, use
-  [memory operations](references/memory-operations.md). Query candidates retain
-  their scope and evidence status; a similarity score or empty result cannot
-  override an explicit current boundary.
-- Read for wanted outcomes as well as known objections. Retrieve by the
-  experience or mechanism the task needs, preserve positive requests even
-  before a result is accepted, and distinguish an invitation to explore from
-  approval of an unseen design. A rejection list is not a creative brief.
-- Judge task fit, visual craft, and personal fit separately. Preference memory
-  guides direction; it does not replace composition, typography, hierarchy,
-  or coherent execution. Diagnose these relationships with
-  [critique and revision](references/critique-revision.md), including when no
-  personal preferences are available.
+  point. Preserve unaffected promises and trace defects across layers within
+  existing task authority.
+- Keep source, build, rendered behavior, deployment, and owner acceptance
+  distinct as evidence layers.
+- Read the project's accepted design entrypoint when present; treat current code
+  as implementation evidence, not automatic aesthetic approval.
+- On Codex, if the operator created a scoped private FC context at
+  `${CODEX_HOME:-$HOME/.codex}/private-continuity/frontend-craft/context.md`,
+  read that small record in full for design/revision work (optional user data;
+  never sweep private directories). Apply relevant recorded preferences as
+  defaults into concrete choices and rendered QA; explicit current direction
+  always wins.
+- Use [memory operations](references/memory-operations.md) only when querying or
+  updating a scoped case catalog. Keep wanted outcomes and rejections distinct;
+  evaluate task fit, visual craft, and personal fit separately.
 - Explicit current direction overrides inferred taste. Cards, gradients,
   density, ornament, and restraint are tools to justify in context, not global
-  likes or bans. Genre conventions do not override an explicit user boundary.
+  likes or bans.
 
 ## Visual materials and asset production
 
@@ -167,12 +155,16 @@ request changes journeys or the product system rather than one local detail.
 
 ### Reference-led implementation
 
-The declared reference is visual authority for its stated scope; the accepted
-product contract governs behavior. Preserve unaffected controls, data, routes,
-handlers, semantics, and states while making the requested change and matching
-measured layout, typography, color, assets, density, and responsive behavior.
-Use [Build](references/build.md) to retain reference/candidate evidence and
-carry even brief yes/no feedback through real integration.
+The declared reference (or a supplied `$reference-loom` kit: `manifest.json`, kept
+anchors, kept `spike`, and optional `HANDOFF.md`) is visual authority for its
+stated scope; the accepted product contract governs behavior. When a
+`$reference-loom` kit is present, its kept anchors, `visual_contract`, and
+approved spike CSS/optical primitives serve as the active build floor for Build
+and QA. Preserve unaffected controls, data, routes, handlers, semantics, and
+states while matching measured layout, typography, color, assets, density, and
+responsive behavior. Use [Build](references/build.md) to retain
+reference/candidate evidence and carry even brief yes/no feedback through real
+integration.
 
 When `$pixel-perfect-reference-ui` is installed and the user wants strict
 replication from a total screenshot, mockup, Figma export, or reference-image
@@ -181,16 +173,18 @@ screenshot or invent substitute visuals when the reference is exact.
 
 ### Net-new or visually unlocked design
 
-Use [design direction](references/design-direction.md) to connect the product's
-purpose and actual content to composition, hierarchy, density, typography,
-material, and interaction. Identify the part whose failure would invalidate the
-whole experience, and resolve it early in the real renderer. This sequences
-the work; it never reduces a requested app to a prototype.
+Start in **Explore mode** first: use `$reference-loom` when installed, or
+[design direction](references/design-direction.md), to connect the product's
+purpose and real content to a falsifiable spatial, optical, and material
+hypothesis—and render a standalone 1-screen real-content browser **plate spike**
+before building a full routed site. A judged small slice tests tension cheaply
+and keeps rejection affordable; once it holds, converge into the complete
+requested surface using [Build](references/build.md).
 
-Ask a small, outcome-changing question when missing user intent matters. When
-the user has no initial idea, offer a reasoned provisional direction and make
-something judgeable instead of demanding a complete brief. Do not make an
-interview, alternatives, or prototype approval a universal prerequisite.
+Ask a small, outcome-changing question only when missing user intent alters the
+product. When the user has no initial idea, offer a reasoned provisional
+direction and make a judgeable plate spike instead of demanding a brief. Do not
+make an interview, alternatives, or prototype approval a universal prerequisite.
 
 ### Products that create visual works
 
@@ -343,7 +337,11 @@ Do not hand off as complete when any in-scope item remains:
 - clipped primary content, unintended horizontal scroll, overlap, hidden focus,
   inaccessible modal/flyout behavior, or unreadable responsive collapse;
 - placeholder copy/data presented as real product state;
-- visual drift from an accepted reference that is still fixable;
+- building a full multi-route app on an unverified open visual direction
+  instead of validating one real-content plate spike first;
+- letting explanatory placards or disclaimers hijack the primary screen, or
+  pasting ungrounded literal clipart onto an unchanged generic grid;
+- visual drift from an accepted reference or `$reference-loom` spike that is still fixable;
 - build-only or screenshot-only evidence presented as runtime or owner
   acceptance;
 - ImageGen output used as a substitute for product reasoning, real UI, or

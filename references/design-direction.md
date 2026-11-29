@@ -35,13 +35,15 @@ colors. Keep a few consequential relationships visible while making; refine
 them when actual content or use contradicts the initial idea.
 
 Find a decisive reference when the available material cannot support a choice,
-or revisions keep returning to the same weak result. Use
-[reference sources](reference-sources.md) for making recipes and research routes,
-and [style slots](style-slots.md) for practiced units. Inspect the relevant
-screen, flow, image, or implementation; a text description cannot establish
-visual or temporal quality. Choose the main direction yourself within current
-authority, with other references contributing named, compatible relationships.
-Continue into making rather than delivering a reading list to the user.
+or revisions keep returning to the same weak result. When `$reference-loom` is
+installed, use it as the dedicated Phase 1 visual-anchoring and plate-spike
+companion; otherwise use [reference sources](reference-sources.md) for making
+recipes and research routes, and [style slots](style-slots.md) for practiced
+units. Inspect the relevant screen, flow, image, or implementation; a text
+description cannot establish visual or temporal quality. Choose the main
+direction yourself within current authority, with other references contributing
+named, compatible relationships. Continue into a judgeable browser slice rather
+than delivering a reading list to the user.
 
 ## Compose from content
 
@@ -127,11 +129,14 @@ by the source/tool contract. An incomplete embedded canvas capture is not a
 complete design, and its presentation frame is not automatically the target
 artifact's frame.
 
-1. **Describe the target in observable relationships.** From the actual
-   reference, identify the relevant hierarchy, relative masses, typography,
-   image treatment, negative space, depth, or movement. State what should carry
-   into this work and what belongs only to the source context. A style name,
-   accent color, or inventory of motifs is not enough to make this judgment.
+1. **Describe the target in falsifiable geometric and optical relationships.**
+   From the actual reference, extract concrete measurable relationships: frame
+   coverage ratios, column/strip widths, depth planes, edge bleed, light/shadow
+   falloff, negative-space tension, typography contrast, and movement. State
+   what should carry into this work and what belongs only to the source context.
+   Never flatten visual references into generic wireframe box prose ("center
+   card with two sidebars"), literal noun-illustration clipart, or museum-placard
+   openings; a style name, accent color, or motif list is never enough.
 2. **Choose a revealing input.** Use content that exposes the essential
    relationship at the intended viewing size. For a general-purpose creative
    tool, add a contrasting input once the direction works so the implementation
